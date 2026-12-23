@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Creative Bakery</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/layout_creativeBakery/assets/Icon-cookie-C5YQdskZ.svg"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/layout_creativeBakery/assets/index-Dk9NZrfU.js"></script>
+    <link rel="stylesheet" crossorigin href="/layout_creativeBakery/assets/index-D_UWKUAg.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a
+          href="#"
+          class="header__logo logo"
+          aria-label="Bakerlab home"
+        >
+          <img
+            src="/layout_creativeBakery/assets/Logo-DgmL-lJh.svg"
+            alt="Bakerlab logo"
+            class="logo__img"
+          />
+        </a>
+
+        <nav
+          class="header__nav"
+          aria-label="Main navigation"
+        >
+          <a
+            href="#products"
+            class="header__link"
+          >
+            Products
+          </a>
+          <a
+            href="#about-us"
+            class="header__link"
+          >
+            About us
+          </a>
+          <a
+            href="#blog"
+            class="header__link"
+          >
+            Blog
+          </a>
+          <a
+            href="#contact-us"
+            class="header__link header__link--contact"
+            aria-label="Contact us"
+          >
+            Contact us
+          </a>
+          <button
+            class="theme-toggle header__theme-toggle"
+            type="button"
+            data-theme-toggle="true"
+          >
+            Blue theme
+          </button>
+        </nav>
+
+        <a
+          href="#menu"
+          class="header__menu-button"
+          aria-label="Open menu"
+        >
+          <img
+            src="data:image/svg+xml,%3csvg%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M2%208H22V10H2V8ZM2%2014H22V16H2V14Z'%20fill='%231C1A26'/%3e%3c/svg%3e"
+            alt="Menu"
+            class="header__menu-icon"
+          />
+        </a>
+      </div>
+    </header>
+
+    <aside
+      class="menu"
+      id="menu"
+    >
+      <div class="menu__inner">
+        <div class="menu__top">
+          <a
+            href="#"
+            class="menu__logo logo"
+            aria-label="Bakerlab home"
+          >
+            <img
+              src="/layout_creativeBakery/assets/Logo-DgmL-lJh.svg"
+              alt="Bakerlab logo"
+              class="logo__img"
+            />
+          </a>
+
+          <a
+            href="#"
+            class="menu__close"
+            aria-label="Close menu"
+          >
+            <img
+              src="data:image/svg+xml,%3csvg%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M12%2010.586L16.95%205.63599L18.364%207.04999L13.414%2012L18.364%2016.95L16.95%2018.364L12%2013.414L7.04999%2018.364L5.63599%2016.95L10.586%2012L5.63599%207.04999L7.04999%205.63599L12%2010.586Z'%20fill='%231C1A26'/%3e%3c/svg%3e"
+              alt="Close menu"
+              class="menu__close-icon"
+            />
+          </a>
+        </div>
+
+        <nav
+          class="menu__nav"
+          aria-label="Mobile navigation"
+        >
+          <a
+            href="#products"
+            class="menu__link"
+          >
+            Products
+          </a>
+          <a
+            href="#about-us"
+            class="menu__link"
+          >
+            About us
+          </a>
+          <a
+            href="#blog"
+            class="menu__link"
+          >
+            Blog
+          </a>
+          <a
+            href="#contact-us"
+            class="menu__link menu__link--contact"
+          >
+            Contact us
+          </a>
+          <button
+            class="theme-toggle menu__theme-toggle"
+            type="button"
+            data-theme-toggle="true"
+          >
+            Blue theme
+          </button>
+        </nav>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="hero">
+        <div class="hero__inner">
+          <p class="hero__subtitle text-body">
+            We bake your fantasies — croissants, cakes, cookies, and cupcakes.
+          </p>
+          <h1 class="hero__title h1">
+            <span>Creative</span>
+            <span>Bakery</span>
+          </h1>
+          <img
+            src="/layout_creativeBakery/assets/Cookie-DaJ4FP5q.png"
+            alt="A large round chocolate chip cookie in the center of the bakery hero section, with golden-brown edges and visible dark chocolate pieces"
+            class="hero__cookie"
+          />
+          <a
+            href="#about-us"
+            class="hero__button button button--outline button--with-cookie"
+          >
+            Learn more
+          </a>
+        </div>
+      </section>
+
+      <section
+        class="products"
+        id="products"
+      >
+        <div class="products__inner">
+          <h2 class="products__title">What we bake</h2>
+          <p class="products__subtitle text-body">
+            We can customize our cookies right for your needs. Just imagine it
+          </p>
+          <div class="products__list">
+            <!-- #region Card 1: Oatmeal Cookies -->
+            <article class="product-card products__card">
+              <img
+                src="/layout_creativeBakery/assets/Photo-1-C_Uf8f1C.png"
+                alt="Oatmeal cookies with golden raisins"
+                class="product-card__image"
+              />
+              <span class="product-card__category">Cakes</span>
+              <p class="product-card__description">
+                Oatmeal cookies with golden raisins, orange peel and chocolate
+                chips
+              </p>
+              <a
+                href="#contact-us"
+                class="product-card__button"
+              >
+                Order
+              </a>
+            </article>
+            <!-- #endregion -->
+            <!-- #region Card 2: Chocolate biscuit -->
+            <article class="product-card products__card">
+              <img
+                src="/layout_creativeBakery/assets/photo-2-CnzClPHF.png"
+                alt="Chocolate biscuit coffee cake"
+                class="product-card__image"
+              />
+              <span class="product-card__category">Cakes</span>
+              <p class="product-card__description">
+                Chocolate biscuit coffee cake topped with a buttercream and
+                powder
+              </p>
+              <a
+                href="#contact-us"
+                class="product-card__button"
+              >
+                Order
+              </a>
+            </article>
+            <!-- #endregion -->
+            <!-- #region Card 3: Donuts  -->
+            <article class="product-card products__card">
+              <img
+                src="/layout_creativeBakery/assets/Photo-3-B4mVuWdb.png"
+                alt="Light multi-layered croissant"
+                class="product-card__image"
+              />
+              <span class="product-card__category">Donuts</span>
+              <p class="product-card__description">
+                Light multi-layered croissant strewn with cinammon and almond
+                “petals”
+              </p>
+              <a
+                href="#contact-us"
+                class="product-card__button"
+              >
+                Order
+              </a>
+            </article>
+            <!-- #endregion -->
+            <!-- #region Card 3: Donuts 2  -->
+            <article class="product-card products__card">
+              <img
+                src="/layout_creativeBakery/assets/Photo-4-BBn5UUs7.png"
+                alt="Light multi-layered croissant strewn with coconut and nuts"
+                class="product-card__image"
+              />
+              <span class="product-card__category">Donuts</span>
+              <p class="product-card__description">
+                Light multi-layered croissant strewn with coconut and nuts
+              </p>
+              <a
+                href="#contact-us"
+                class="product-card__button"
+              >
+                Order
+              </a>
+            </article>
+            <!-- #endregion -->
+            <!-- #region Card 3: Pebble  -->
+            <article class="product-card products__card">
+              <img
+                src="/layout_creativeBakery/assets/Photo-5-C8BNwpMf.png"
+                alt="Chocolate salted caramel, Vanilla frutti pebbles"
+                class="product-card__image"
+              />
+              <span class="product-card__category">Cakes</span>
+              <p class="product-card__description">
+                Chocolate salted caramel, Vanilla frutti pebbles
+              </p>
+              <a
+                href="#contact-us"
+                class="product-card__button"
+              >
+                Order
+              </a>
+            </article>
+            <!-- #endregion -->
+            <!-- #region Card 3: Cookie  -->
+            <article class="product-card products__card">
+              <img
+                src="/layout_creativeBakery/assets/Photo-6-uxvIeloZ.png"
+                alt="Oatmeal cookies with golden raisins"
+                class="product-card__image"
+              />
+              <span class="product-card__category">Cookies</span>
+              <p class="product-card__description">
+                Oatmeal cookies with golden raisins, orange zest and chocolate
+                chips
+              </p>
+              <a
+                href="#contact-us"
+                class="product-card__button"
+              >
+                Order
+              </a>
+            </article>
+            <!-- #endregion -->
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="about-us"
+        id="about-us"
+      >
+        <div class="about-us__inner">
+          <div class="about-us__intro">
+            <h2 class="about-us__title">
+              Few words
+              <br />
+              About us
+            </h2>
+            <p class="about-us__description text-body">
+              Like many design teams, Onfido made the transition from Abstract +
+              Sketch, to Figma in the last couple of years. One of the common
+              resistance points internally before making that switch, was
+              Figma’s lack of Git-style branching that Abstract enabled. The
+              design team had come to rely on branching and had built a lot of
+              our processes around it.
+            </p>
+          </div>
+          <div class="about-us__stats">
+            <div class="about-us__stat">
+              <p class="about-us__stat-value">2015</p>
+              <p class="about-us__stat-label">Foundation year</p>
+            </div>
+
+            <div class="about-us__stat">
+              <p class="about-us__stat-value">23</p>
+              <p class="about-us__stat-label">Stores</p>
+            </div>
+
+            <div class="about-us__stat">
+              <p class="about-us__stat-value">155</p>
+              <p class="about-us__stat-label">Companies</p>
+            </div>
+
+            <div class="about-us__stat">
+              <p class="about-us__stat-value">10K+</p>
+              <p class="about-us__stat-label">Clients</p>
+            </div>
+          </div>
+          <img
+            src="/layout_creativeBakery/assets/Crumbs-CvNC0i-w.png"
+            alt="Cookie crumbs scattered across the page"
+            class="about-us__crumbs"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="footer"
+      id="contact-us"
+    >
+      <div class="footer__container">
+        <div class="footer__top">
+          <a
+            href="#"
+            class="footer__logo logo"
+            aria-label="Bakerlab home"
+          >
+            <img
+              src="/layout_creativeBakery/assets/Logo(white)-CBB0BkFN.svg"
+              alt="Bakerlab logo"
+              class="logo__img footer__logo-img"
+            />
+          </a>
+
+          <nav
+            class="footer__nav"
+            aria-label="Footer navigation"
+          >
+            <p class="footer__title">Menu</p>
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a
+                  href="#products"
+                  class="footer__link"
+                >
+                  Products
+                </a>
+              </li>
+              <li class="footer__item">
+                <a
+                  href="#about-us"
+                  class="footer__link"
+                >
+                  About us
+                </a>
+              </li>
+              <li class="footer__item">
+                <a
+                  href="#contact-us"
+                  class="footer__link"
+                >
+                  Contact us
+                </a>
+              </li>
+              <li class="footer__item">
+                <a
+                  href="#blog"
+                  class="footer__link"
+                >
+                  Blog
+                </a>
+              </li>
+              <li class="footer__item">
+                <a
+                  href="#terms-and-privacy"
+                  class="footer__link"
+                >
+                  Terms & Privacy
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer__contacts">
+          <h2 class="footer__heading">Contact us</h2>
+
+          <div class="footer__contact-group">
+            <span class="footer__label">Call us</span>
+            <a
+              href="tel:+1234567890"
+              class="footer__link"
+            >
+              (629) 555-0129
+            </a>
+            <a
+              href="tel:+1234567891"
+              class="footer__link"
+            >
+              (603) 555-0123
+            </a>
+            <a
+              href="tel:+1234567891"
+              class="footer__link"
+            >
+              (704) 555-0127
+            </a>
+          </div>
+
+          <div class="footer__contact-group">
+            <span class="footer__label">Email us</span>
+            <a
+              href="mailto:bakerlab@example.com"
+              class="footer__link"
+            >
+              bakerlab@example.com
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__socials">
+            <!--Instagram -->
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer__social-link"
+              aria-label="Instagram"
+            >
+              <img
+                src="data:image/svg+xml,%3csvg%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M12%202C14.717%202%2015.056%202.01%2016.122%202.06C17.187%202.11%2017.912%202.277%2018.55%202.525C19.21%202.779%2019.766%203.123%2020.322%203.678C20.8305%204.1779%2021.224%204.78259%2021.475%205.45C21.722%206.087%2021.89%206.813%2021.94%207.878C21.987%208.944%2022%209.283%2022%2012C22%2014.717%2021.99%2015.056%2021.94%2016.122C21.89%2017.187%2021.722%2017.912%2021.475%2018.55C21.2247%2019.2178%2020.8311%2019.8226%2020.322%2020.322C19.822%2020.8303%2019.2173%2021.2238%2018.55%2021.475C17.913%2021.722%2017.187%2021.89%2016.122%2021.94C15.056%2021.987%2014.717%2022%2012%2022C9.283%2022%208.944%2021.99%207.878%2021.94C6.813%2021.89%206.088%2021.722%205.45%2021.475C4.78233%2021.2245%204.17753%2020.8309%203.678%2020.322C3.16941%2019.8222%202.77593%2019.2175%202.525%2018.55C2.277%2017.913%202.11%2017.187%202.06%2016.122C2.013%2015.056%202%2014.717%202%2012C2%209.283%202.01%208.944%202.06%207.878C2.11%206.812%202.277%206.088%202.525%205.45C2.77524%204.78218%203.1688%204.17732%203.678%203.678C4.17767%203.16923%204.78243%202.77573%205.45%202.525C6.088%202.277%206.812%202.11%207.878%202.06C8.944%202.013%209.283%202%2012%202ZM12%207C10.6739%207%209.40215%207.52678%208.46447%208.46447C7.52678%209.40215%207%2010.6739%207%2012C7%2013.3261%207.52678%2014.5979%208.46447%2015.5355C9.40215%2016.4732%2010.6739%2017%2012%2017C13.3261%2017%2014.5979%2016.4732%2015.5355%2015.5355C16.4732%2014.5979%2017%2013.3261%2017%2012C17%2010.6739%2016.4732%209.40215%2015.5355%208.46447C14.5979%207.52678%2013.3261%207%2012%207V7ZM18.5%206.75C18.5%206.41848%2018.3683%206.10054%2018.1339%205.86612C17.8995%205.6317%2017.5815%205.5%2017.25%205.5C16.9185%205.5%2016.6005%205.6317%2016.3661%205.86612C16.1317%206.10054%2016%206.41848%2016%206.75C16%207.08152%2016.1317%207.39946%2016.3661%207.63388C16.6005%207.8683%2016.9185%208%2017.25%208C17.5815%208%2017.8995%207.8683%2018.1339%207.63388C18.3683%207.39946%2018.5%207.08152%2018.5%206.75ZM12%209C12.7956%209%2013.5587%209.31607%2014.1213%209.87868C14.6839%2010.4413%2015%2011.2044%2015%2012C15%2012.7956%2014.6839%2013.5587%2014.1213%2014.1213C13.5587%2014.6839%2012.7956%2015%2012%2015C11.2044%2015%2010.4413%2014.6839%209.87868%2014.1213C9.31607%2013.5587%209%2012.7956%209%2012C9%2011.2044%209.31607%2010.4413%209.87868%209.87868C10.4413%209.31607%2011.2044%209%2012%209V9Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                alt="instagram-social"
+                class="footer__social-icon"
+              />
+            </a>
+            <!--Facebook -->
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer__social-link"
+              aria-label="Facebook"
+            >
+              <img
+                src="data:image/svg+xml,%3csvg%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M14%2013.5H16.5L17.5%209.5H14V7.5C14%206.47%2014%205.5%2016%205.5H17.5V2.14C17.174%202.097%2015.943%202%2014.643%202C11.928%202%2010%203.657%2010%206.7V9.5H7V13.5H10V22H14V13.5Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                alt="facebook-social"
+                class="footer__social-icon"
+              />
+            </a>
+            <!--Twitter -->
+            <a
+              href="https://twitter.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer__social-link"
+              aria-label="Twitter"
+            >
+              <img
+                src="data:image/svg+xml,%3csvg%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M22.162%205.65593C21.3986%205.99362%2020.589%206.2154%2019.76%206.31393C20.6337%205.79136%2021.2877%204.96894%2021.6%203.99993C20.78%204.48793%2019.881%204.82993%2018.944%205.01493C18.3146%204.34151%2017.4804%203.89489%2016.5709%203.74451C15.6615%203.59413%2014.7279%203.74842%2013.9153%204.18338C13.1026%204.61834%2012.4564%205.30961%2012.0771%206.14972C11.6978%206.98983%2011.6067%207.93171%2011.818%208.82893C10.1551%208.74558%208.52832%208.31345%207.04328%207.56059C5.55823%206.80773%204.24812%205.75097%203.19799%204.45893C2.82628%205.09738%202.63095%205.82315%202.63199%206.56193C2.63199%208.01193%203.36999%209.29293%204.49199%2010.0429C3.828%2010.022%203.17862%209.84271%202.59799%209.51993V9.57193C2.59819%2010.5376%202.93236%2011.4735%203.54384%2012.221C4.15532%2012.9684%205.00647%2013.4814%205.95299%2013.6729C5.33661%2013.84%204.6903%2013.8646%204.06299%2013.7449C4.32986%2014.5762%204.85%2015.3031%205.55058%2015.824C6.25117%2016.3449%207.09712%2016.6337%207.96999%2016.6499C7.10247%2017.3313%206.10917%2017.8349%205.04687%2018.1321C3.98458%2018.4293%202.87412%2018.5142%201.77899%2018.3819C3.69069%2019.6114%205.91609%2020.264%208.18899%2020.2619C15.882%2020.2619%2020.089%2013.8889%2020.089%208.36193C20.089%208.18193%2020.084%207.99993%2020.076%207.82193C20.8949%207.23009%2021.6016%206.49695%2022.163%205.65693L22.162%205.65593Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                alt="twitter-social"
+                class="footer__social-icon"
+              />
+            </a>
+          </div>
+
+          <p class="footer__copyright">© Bakerlab 2022</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
